@@ -12,7 +12,7 @@
     "dist": "tsc -p tsconfig.json && electron-builder --publish never"
   },
   "devDependencies": {
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "electron": "45.4.1",
     "electron-builder": "26.18.0",
     "typescript": "7.0.2"
